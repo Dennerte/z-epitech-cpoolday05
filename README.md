@@ -4,6 +4,11 @@ C exercises on iteration, recursion, and basic number algorithms. The project in
 
 Completed as part of the Epitech Barcelona minor.
 
+## Techniques covered
+
+- Iterative and recursive implementations of factorial and integer powers.
+- Primality testing and searching for the next prime.
+
 ## Build and run
 
 These exercises provide functions you can call from a small C test program. For example, call `my_compute_factorial_it(5)` and print the return value from your own `main`.
